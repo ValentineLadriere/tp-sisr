@@ -1,3 +1,16 @@
+**Script bash installation docker et docker compose**
+
+![alt text](<Capture du 2025-11-26 09-02-56.png>) ![alt text][def]
+
+
+
+WORDPRESS: http://192.168.20.35:8080
+
+ZABBIX: http://192.168.20.35:8081
+
+
+[def]: <Capture du 2025-11-26 09-03-23.png>
+
     **Le script install_docker.sh a été développé pour :**
 
 Vérifier les privilèges administrateur.
@@ -282,3 +295,5 @@ Permettent la persistance des données entre redémarrages
         logs : Affiche les logs d'un service
 
         -f : "Follow" - affiche les logs en temps réel
+
+
